@@ -1,0 +1,1 @@
+unsigned char *load_pgm(const char *path, int *width, int *height);
